@@ -10,7 +10,7 @@ Sur le dimensionnement de la gaine:
 |2.5 mm²|11.9 mm²|35.7 mm²|
 |6 mm²|22.9 mm²|68.7 mm²|
 |10 mm²|33.6 mm²|100.8 mm²|
-|16 mm²|50.3 mm²|150.9 m²|
+|16 mm²|50.3 mm²|150.9 mm²|
 
 |Diamètre de la gaine ICTA|Section disponible (remplissage à un 1/3)|
 |--|--|
