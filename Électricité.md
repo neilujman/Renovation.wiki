@@ -1,0 +1,20 @@
+**GAINE ICTA**
+
+Sur le dimensionnement de la gaine:
+
+
+
+|Section conducteur|Section totale occupée (avec l'isolant)|
+|--|--|
+|1.5 mm²|8.55 mm²|
+|2.5 mm²|11.9 mm²|
+|6 mm²|22.9 mm²|
+|10 mm²|33.6 mm²|
+|16 mm²|50.3 mm²|
+
+|Diamètre de la gaine ICTA|Section disponible (remplissage à un 1/3)|
+|--|--|
+|16 mm|30 mm²|
+|20 mm|52 mm²|
+|25 mm|88 mm²|
+|32 mm|155 mm²|
