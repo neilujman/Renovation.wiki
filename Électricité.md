@@ -19,4 +19,4 @@ Sur le dimensionnement de la gaine:
 |25 mm|88 mm²|
 |32 mm|155 mm²|
 
-
+![cablage couloir](https://github.com/neilujman/Renovation/blob/main/cablage_couloir.png)
