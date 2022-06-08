@@ -19,4 +19,12 @@ Sur le dimensionnement de la gaine:
 |25 mm|88 mm²|
 |32 mm|155 mm²|
 
+|Diamètre du tube IRL|Section disponible (remplissage à un 1/3)|
+|--|--|
+|16 mm|44 mm²|
+|20 mm|75 mm²|
+|25 mm|120 mm²|
+|32 mm|202 mm²|
+
+
 ![cablage couloir](https://github.com/neilujman/Renovation/blob/main/cablage_couloir.png)
